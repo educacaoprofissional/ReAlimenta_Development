@@ -1,0 +1,5 @@
+REALIMENTA V6 — COZINHA INTELIGENTE
+No Codespaces: npm ci; npm start; abra porta 5173 privada.
+Tela inicial: Painel da cozinha.
+Admin: admin / admin123. Laboratório: executar simulação e abrir painel da cozinha.
+Apenas dados fictícios. Consulte README.md.
