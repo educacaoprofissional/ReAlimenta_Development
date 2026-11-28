@@ -1,0 +1,6 @@
+REalimenta V4
+1. Abra o Codespaces.
+2. npm ci
+3. npm start
+4. Abra a porta 5173 (privada).
+Leia README.md para testar o fluxo completo.
