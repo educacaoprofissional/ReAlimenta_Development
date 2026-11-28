@@ -1,1 +1,0 @@
-V5: npm ci; npm start; porta 5173; admin/admin123; Abrir laboratório. Dados fictícios, sem gravação no banco.
