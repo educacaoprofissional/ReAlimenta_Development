@@ -1,7 +1,0 @@
-REalimenta — versão didática
-1. Abra o projeto no GitHub Codespaces.
-2. No terminal: npm start
-   Se faltar dependência: npm ci
-3. Abra a porta 5173 na aba PORTS.
-4. Clique em Preencher acesso de teste e depois em Entrar e votar.
-Use somente dados fictícios e mantenha a porta privada.
