@@ -1,0 +1,10 @@
+REALIMENTA V7 — ASSISTENTE DE CARDÁPIOS
+1. Substitua os arquivos no mesmo repositório GitHub, incluindo .devcontainer.
+2. No Codespaces: npm ci
+3. npm run check
+4. npm start
+5. Abra a porta 5173 (privada).
+6. Administrador: admin / admin123. Configure referências no Assistente de cardápios.
+7. Abra Cozinha e fale ou digite o cardápio. Confira e envie para revisão.
+8. Administrador importa o pedido e salva o cardápio. Consulte README.md para roteiro completo.
+Somente dados fictícios. Não há tabela per capita oficial pré-carregada.

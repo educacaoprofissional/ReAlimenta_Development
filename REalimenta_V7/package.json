@@ -1,0 +1,38 @@
+{
+  "name": "realimenta",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "npm start",
+    "backend": "node backend/server.cjs",
+    "start": "npm run build && node backend/server.cjs --web",
+    "build": "vite build",
+    "preview": "vite preview --host 0.0.0.0 --port 4173",
+    "check": "tsc --noEmit",
+    "dev:frontend": "vite --host 0.0.0.0 --port 5173 --strictPort",
+    "dev:hot": "concurrently -k -n API,WEB \"npm run backend\" \"npm run dev:frontend\"",
+    "demo:350": "npm run build && node scripts/demo350.cjs"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "express": "^5.2.1",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "sqlite3": "^6.0.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.0.0",
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@vitejs/plugin-react": "^6.0.0",
+    "concurrently": "^10.0.5",
+    "tailwindcss": "^4.0.0",
+    "typescript": "^5.7.0",
+    "vite": "^8.0.0"
+  },
+  "engines": {
+    "node": ">=22.12.0 <23"
+  }
+}
