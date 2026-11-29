@@ -1,0 +1,12 @@
+REALIMENTA V13.1 — INICIALIZAÇÃO SIMPLIFICADA
+1. Descompacte o ZIP na raiz do repositório GitHub. Preserve backend/realimenta.db localmente; não envie o banco ao GitHub. Faça backup antes de atualizar.
+2. Abra Code > Codespaces > Create codespace. Use o terminal na pasta que contém package.json.
+3. Execute apenas: bash APRESENTAR.sh
+4. Na aba PORTAS, mantenha 5173 privada e abra no navegador. Não publique 11434.
+O script instala dependências, prepara PDF/XLSX, tenta instalar Ollama e baixar Qwen 2.5 (primeiro uso), inicia IA e aplicação. Se a IA falhar, permanece a busca documental. Repetir o comando reutiliza dependências e modelo disponíveis. Para iniciar sem baixar IA: bash APRESENTAR.sh --sem-ia
+A instalação ocorre no ambiente remoto, não no computador da escola. Internet, espaço e cota gratuita de Codespaces são necessários. Não há API comercial. Não habilite cobrança para este teste.
+Acessos: admin/admin123; cozinha/cozinha123; dev/dev123; aluno 123456/123456.
+Teste: cozinha informa cardápio, admin aprova, aluno vota, DEV importa cardápio e envia simulação à cozinha. Gere alunos fictícios somente em banco de demonstração.
+RAG: Admin > Opções avançadas > Base de conhecimento. Importe documento original PDF textual, CSV, TXT ou XLSX (até 5 MB), com origem. Busque um alimento presente no documento. Biblioteca inicialmente vazia; catálogo numérico V12 já incluído, não substitui os PDFs. IA não altera gramaturas. PDF escaneado exige OCR externo.
+Para encerrar: Ctrl+C. Para reabrir: bash APRESENTAR.sh.
+Autenticação demonstrativa: use apenas dados fictícios. Porções P/M/G são fatores de teste, não oficiais. Consulte RAG_V13.md e REFERENCIAS_V12.md para limites técnicos.
