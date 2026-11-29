@@ -1,7 +1,0 @@
-REALIMENTA V11 — AUTOMAÇÃO GRATUITA
-Envie os arquivos descompactados à raiz do repositório. Use Node 22.
-Na pasta com package.json: npm ci; npm run check; npm start. Porta privada 5173.
-Usuários demonstrativos: admin/admin123; cozinha/cozinha123; dev/dev123; aluno 123456/123456.
-No DEV, importe o cardápio aprovado: pesos faltantes são preenchidos automaticamente com valores fictícios, exclusivos da simulação. Não são parâmetros oficiais. Nutrientes são calculados apenas quando todos os itens possuem composição cadastrada.
-Na operação real, pesos continuam dependentes de referências verificadas; a contagem de refeições não depende disso.
-IA LOCAL OPCIONAL: em um Codespace com Ollama instalado (https://ollama.com/download/linux), execute ollama serve em um terminal e ollama pull qwen2.5:0.5b em outro. Depois REALIMENTA_LOCAL_AI=1 npm start. A IA sugere nomes de pratos na conferência da cozinha; não fornece pesos nem publica automaticamente. Sem Ollama, funciona por regras. Não exige API comercial. O modelo e a compilação integral não foram testados neste ambiente; npm offline não tinha todas as dependências. Codespaces gratuito somente dentro da cota. Use dados fictícios e porta privada: autenticação ainda demonstrativa.
