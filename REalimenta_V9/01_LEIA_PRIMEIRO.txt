@@ -1,7 +1,0 @@
-REALIMENTA V9 — CENTRAL ADMINISTRATIVA GUIADA
-No Codespaces: npm ci; npm run check; npm start. Abra a porta 5173.
-Admin: admin / admin123. Desenvolvedor: dev / dev123 (REALIMENTA_DEV_PASSWORD permite trocar a senha).
-O laboratório é isolado em memória no navegador; não importa cardápios operacionais e não grava votos. Não é um ambiente de homologação integral com servidor próprio.
-O assistente administrativo usa regras e dados do sistema, não IA generativa. O reconhecimento de voz permanece no perfil cozinha.
-Use somente dados fictícios, porta privada. A autenticação é demonstrativa; não usar em produção.
-Testes: node tests/assistente.cjs; node tests/planejamento.cjs; node --experimental-strip-types tests/simulacao.cjs; python3 tests/aprovacao.py.
